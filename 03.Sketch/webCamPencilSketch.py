@@ -12,7 +12,7 @@ while True:
     ret, webcam_image = cam.read()  # 프레임 1개마다 읽기
 
     # 웹캠 영상으로부터 프레임(이미지)를 잘 받았으면 실행함
-    if ret is True:
+    if ret:
 
         # 흑백사진으로 변경
         gray = cv2.cvtColor(webcam_image, cv2.COLOR_BGR2GRAY)
